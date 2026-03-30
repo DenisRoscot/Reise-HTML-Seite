@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reiseideen Forever</title>
+     <style>
+        /* Smooth scrolling makes the jump look nicer */
+        html { scroll-behavior: smooth; }
+        body { font-family: sans-serif; line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 20px; }
+        nav { background: #eee; padding: 10px; position: sticky; top: 0; }
+        section { padding: 50px 0; border-bottom: 1px solid #ccc; }
+    </style>
+</head>
+<body>
+     <h1>Reise-Portal</h1>
+
+    <!-- 1. Navigation Menu -->
+    <nav>
+        <strong>Navigation:</strong> 
+        <a href="#ziele">Reiseziele</a> | 
+        <a href="#galerie">Galerie</a> | 
+        <a href="#kontaktformular">Kontakt</a>
+    </nav>
+
+    <!-- 2. Section: Lists -->
+    <section id="ziele">
+        <h2>Meine Wunschziele</h2>
+        <ul>
+            <li>Lissabon, Portugal</li>
+            <li>Tokio, Japan</li>
+            <li>Reykjavík, Island</li>
+        </ul>
+    </section>
+
+    <!-- 3. Section: Images -->
+    <section id="galerie">
+        <h2>Impressionen</h2>
+        <img src="Images/lis1.jpg" alt="Traumziel" width="400">
+        <img src="Images/lis2.jpg" alt="Traumziel" width="400">
+        <p>Ein kleiner Einblick in meine Reiseplanung.</p>
+    </section>
+
+    <!-- 4. Section: Form -->
+    <section id="kontaktformular">
+        <h2>Schreib mir</h2>
+        <form action="#" method="post">
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name"><br><br>
+            
+            <label for="datum">Reisezeitraum:</label><br>
+            <input type="date" id="datum" name="datum"><br><br>
+            
+            <button type="submit">Absenden</button>
+        </form>
+    </section>
+
+    <footer>
+        <p><a href="#top">Nach oben springen</a></p>
+    </footer>
+    <h1>Meine Reiseideen für die Zukunft</h1>
+    <p>Hier sammle ich alle Orte, die ich in naher Zukunft besuchen möchte. 
+        Von Städtetrips bis hin zu entspannten Tagen am Meer – diese Liste hilft mir 
+        dabei, meine Träume in die Tat umzusetzen.
+    </p>
+    <ul>
+        <li>Eine Safari in Afrika, um die Tierwelt zu erleben.</li>
+        <li>Eine Kreuzfahrt durch die Karibik, um die wunderschönen Strände zu genießen.</li>
+        <li>Eine Wanderung durch die Alpen, um die atemberaubende Landschaft zu sehen.</li>
+        <li>Ein Besuch in Japan während der Kirschblütenzeit, um die Schönheit der Natur zu erleben.</li>
+    </ul>
+    <p>Und hier sind einige Ideen für meine To-do-Liste der nächsten Zeit:
+    
+    </p>
+     <ol>
+        <li>Lissabon, Portugal (wegen der Architektur und des Essens)</li>
+        <li>Die Alpen (zum Wandern im Sommer)</li>
+        <li>Tokio, Japan (für die Kultur und Technik)</li>
+    </ol>
+      <h2>Inspiration & Planung</h2>
+    <p>Ich werde diese Liste regelmäßig aktualisieren, um sicherzustellen, dass ich keine meiner Reiseideen vergesse. 
+        Es ist wichtig, sich Ziele zu setzen und Pläne zu schmieden, um die Welt zu erkunden und neue Erfahrungen zu sammeln.
+    </p>   
+     <ul>
+        <li> <a href="https://www.tripadvisor.de/Tourism-g189158-Lisbon_Lisbon_District_Central_Portugal-Vacations.html" target="_blank">TripAdvisor - Bewertungen und Tipps</a></li>
+        <img src="Images/lisabon.jpg"   alt="Bild von Lissabon" width="300" title="Lisabon View">
+        <li> <a href="https://www.japan.travel/de/de/tokyo/" target="_blank">Japan Travel - Tokio</a></li>
+     <img src="Images/tokio.jpg"   alt="Bild von Tokio" width="300" title="Tokio View">
+    </ul>
+    <section>
+    <h2>Plane dein nächstes Abenteuer</h2>
+    <p>Hinterlasse mir eine Nachricht, wohin die Reise gehen soll!</p>
+
+    <form>
+        <!-- Textfeld 1: Vorname -->
+        <p>
+            <label for="vorname">Vorname:</label><br>
+            <input type="text" id="vorname" name="vorname" placeholder="Dein Vorname">
+        </p>
+
+        <!-- Textfeld 2: Reiseziel -->
+        <p>
+            <label for="ziel">Wunsch-Reiseziel:</label><br>
+            <input type="text" id="ziel" name="ziel" placeholder="z.B. Island">
+        </p>
+
+        <!-- E-Mail Feld -->
+        <p>
+            <label for="email">Deine E-Mail Adresse:</label><br>
+            <input type="email" id="email" name="email" required placeholder="name@beispiel.de">
+        </p>
+
+        <!-- Absende-Button -->
+        <button type="submit">Anfrage abschicken</button>
+    </form>
+</section>
+     <p>
+    <em>"Ich helfe dir gerne dabei, die besten Cafés in Lissabon zu finden oder 
+    deinen Kofferinhalt zu optimieren!" Für Kooperationsanfragen oder Ideen hinterlassen Sie mir bitte eine Nachricht. Meine Kontaktdaten finden Sie hier: ></em>
+    <a href="kontakt.html">Kontakt</a>
+</p>
+</body>
+</html>

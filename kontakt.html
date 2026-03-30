@@ -1,0 +1,60 @@
+    <!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Kontakt - Meine Reiseideen</title>
+</head>
+<body>
+
+    <h1>Kontakt</h1>
+    
+    <h3>Meine Adresse</h3>
+    <p>
+        Denis Roscot<br>
+        DCI Strasse 1<br>
+        10000 Berlin
+    </p>
+
+    <hr>
+<h3>Reiseanfrage planen</h3>
+
+<!-- Form with action and method -->
+<form action="#" method="post">
+    
+    <p>
+        <label for="benutzername">Name:</label><br>
+        <input type="text" id="benutzername" name="name" placeholder="Dein Name">
+    </p>
+
+    <p>
+        <label for="kontakt_email">E-Mail Adresse:</label><br>
+        <input type="email" id="kontakt_email" name="email" required placeholder="name@beispiel.de">
+    </p>
+
+    <!-- NEW: Date Field -->
+    <p>
+        <label for="reisedatum">Wann möchtest du verreisen?</label><br>
+        <input type="date" id="reisedatum" name="datum">
+    </p>
+
+    <!-- NEW: Checkbox -->
+    <p>
+        <input type="checkbox" id="newsletter" name="newsletter" value="ja">
+        <label for="newsletter">Ja, schick mir Reise-Geheimtipps per E-Mail!</label>
+    </p>
+
+    <p>
+        <label for="nachricht_text">Deine Nachricht:</label><br>
+        <textarea id="nachricht_text" name="nachricht" rows="3" placeholder="Schreib mir hier..."></textarea>
+    </p>
+
+    <button type="submit">Anfrage absenden</button>
+</form>
+
+
+    <p><a href="index.html">Zurück zur Startseite</a></p>
+
+</body>
+</html>
+</body>
+</html>
